@@ -10,6 +10,7 @@ export default {
     rules: {
         'arrow-body-style': ["error", "as-needed"],
         eqeqeq: ["error"],
+        curly: ["error", "all"],
         '@stylistic/arrow-parens': ["error", "always"],
         // Остальные опции indent — значения по умолчанию. JSX тоже выравнивает этот же indent.
         '@stylistic/indent': ['error', 2],
