@@ -6,7 +6,11 @@ export default {
     plugins: { react, 'react-hooks': reactHooks, '@stylistic': stylistic },
     rules: {
         'react/function-component-definition': [
-            2, {"namedComponents": ["arrow-function"]}
+            'error',
+            {
+                namedComponents: 'arrow-function',
+                unnamedComponents: 'arrow-function',
+            },
         ],
         'no-restricted-syntax': [
             'error',

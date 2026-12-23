@@ -10,7 +10,11 @@ export default {
     rules: {
         'arrow-body-style': ["error", "as-needed"],
         eqeqeq: ["error"],
+        'prefer-const': 'error',
         curly: ["error", "all"],
+        '@stylistic/brace-style': ['error', '1tbs', { allowSingleLine: false }],
+        '@stylistic/block-spacing': ['error', 'always'],
+        '@stylistic/space-before-blocks': ['error', 'always'],
         '@stylistic/arrow-parens': ["error", "always"],
         // Остальные опции indent — значения по умолчанию. JSX тоже выравнивает этот же indent.
         '@stylistic/indent': ['error', 2],
